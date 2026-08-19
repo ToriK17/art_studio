@@ -3,8 +3,11 @@ import React, { createContext, ReactNode, useState, useEffect } from 'react';
 export interface Painting {
   sys: { id: string };
   title: string;
+  spanishTitle?: string;
   dimensions?: string;
   mediaType?: string;
+  spanishMediaType?: string;
+  spanishDescription?: string;
   imageFile: {
     description?: string;
     url: string;
@@ -37,8 +40,11 @@ export const PaintingsProvider: React.FC<PaintingsProviderProps> = ({ children }
             items {
               sys { id }
               title
+              spanishTitle
               dimensions
               mediaType
+              spanishMediaType
+              spanishDescription
               imageFile {
                 description
                 url
@@ -61,8 +67,19 @@ export const PaintingsProvider: React.FC<PaintingsProviderProps> = ({ children }
           }
         );
 
+        if (!response.ok) {
+          console.error('GraphQL request failed:', response.status, await response.text());
+          return;
+        }
+
         const result = await response.json();
-        const items = result.data.paintingPostCollection.items;
+
+        if (result.errors) {
+          console.error('GraphQL errors:', result.errors);
+        }
+
+        const items = result.data?.paintingPostCollection?.items;
+        if (!items) return;
 
         const uniqueUrls = new Set();
         const filteredItems = items.filter((item: Painting) => {

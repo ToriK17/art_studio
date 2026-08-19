@@ -51,6 +51,10 @@ interface Translations {
     li26: string;
     li27: string;
     li28: string;
+    li29: string;
+    li30: string;
+    li31: string;
+    li32: string;
     links: string;
     links1: string;
     links2: string;
@@ -96,6 +100,10 @@ const li25 = (translations as Translations)[language].li25;
 const li26 = (translations as Translations)[language].li26;
 const li27 = (translations as Translations)[language].li27;
 const li28 = (translations as Translations)[language].li28;
+const li29 = (translations as Translations)[language].li29;
+const li30 = (translations as Translations)[language].li30;
+const li31 = (translations as Translations)[language].li31;
+const li32 = (translations as Translations)[language].li32;
 const links = (translations as Translations)[language].links;
 const links1 = (translations as Translations)[language].links1;
 const links2 = (translations as Translations)[language].links2;
@@ -157,6 +165,14 @@ const isMobile = useIsMobile();
                   <li>{li25}</li>
                   <li>{li26}<a href="https://tpandgo.com/el-grito-del-silencio-or-artista-plastico-jaime-kafati" target="_blank" rel="noreferrer">{li27}</a></li>
                   <li>{li28}<a href="https://www.contemporaryartcuratormagazine.com/home-2/jaime-kafati-spotlight" target="_blank" rel="noreferrer">Art Legends of Our Time by Contemporary Art Curator Magazine</a></li>
+                  <li>
+                    {li29}
+                    <br />
+                    <img src="/assets/images/peoples-artist-badge-2026.jpg" alt="2026 Selected Artist – The People's Artist Competition" style={{ width: '120px', marginTop: '0.5rem', borderRadius: '4px' }} />
+                  </li>
+                  <li>{li30} – <a href="https://www.gallerium.art/p/signs-and-symbols-2026.html?name=jaime-kafati" target="_blank" rel="noreferrer">Signs and Symbols 2026</a></li>
+                  <li>{li31} – <a href="https://www.gallerium.art/p/nudus-2026.html?AW=AW127143916" target="_blank" rel="noreferrer">Nudus 2026</a></li>
+                  <li>{li32} – <a href="https://www.artistonish.com/p/april2026.html" target="_blank" rel="noreferrer">Artistonish April 2026</a></li>
                   </ul>
 
                 <h3 style={{ color: '#fff' }}>{links}</h3>
@@ -214,6 +230,14 @@ const isMobile = useIsMobile();
                   <li>{li25}</li>
                   <li>{li26}<a className='blue-tags' href="https://tpandgo.com/el-grito-del-silencio-or-artista-plastico-jaime-kafati" target="_blank" rel="noreferrer">{li27}</a></li>
                   <li>{li28}<a className='blue-tags' href="https://www.contemporaryartcuratormagazine.com/home-2/jaime-kafati-spotlight" target="_blank" rel="noreferrer">Art Legends of Our Time by Contemporary Art Curator Magazine</a></li>
+                  <li>
+                    {li29}
+                    <br />
+                    <img src="/assets/images/peoples-artist-badge-2026.jpg" alt="2026 Selected Artist – The People's Artist Competition" style={{ width: '120px', marginTop: '0.5rem', borderRadius: '4px' }} />
+                  </li>
+                  <li>{li30} – <a className='blue-tags' href="https://www.gallerium.art/p/signs-and-symbols-2026.html?name=jaime-kafati" target="_blank" rel="noreferrer">Signs and Symbols 2026</a></li>
+                  <li>{li31} – <a className='blue-tags' href="https://www.gallerium.art/p/nudus-2026.html?AW=AW127143916" target="_blank" rel="noreferrer">Nudus 2026</a></li>
+                  <li>{li32} – <a className='blue-tags' href="https://www.artistonish.com/p/april2026.html" target="_blank" rel="noreferrer">Artistonish April 2026</a></li>
                   </ul>
 
                 <h3 className="blackTextImportant">{links}</h3>
