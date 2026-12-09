@@ -32,6 +32,13 @@ An Ionic React app built with Vite.
    Find these in the Contentful dashboard under **Settings → API keys**.
    Without these, the Gallery page will not load any content.
 
+   > **Note on the access token:** Vite inlines every `VITE_*` variable into the
+   > client bundle, so this token is publicly readable in the built JavaScript.
+   > That is expected for Contentful: the GraphQL Content API only accepts
+   > read-only tokens. Use the **Content Delivery API** token (never the Preview
+   > token, which would expose unpublished drafts), and scope the API key to a
+   > single environment.
+
 4. Start the development server:
 
    npm run dev
