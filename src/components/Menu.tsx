@@ -108,19 +108,19 @@ const Menu: React.FC = () => {
           ))}
         </IonList>
         <IonList id="social-list">
-          <IonItem lines="none" href="https://www.instagram.com/kafati_art_studio/?hl=en" target="_blank" detail={false}>
+          <IonItem lines="none" href="https://www.instagram.com/kafati_art_studio/?hl=en" target="_blank" rel="noreferrer" detail={false}>
             <IonIcon slot="start" icon={logoInstagram} style={{ color: 'white' }} />
             Instagram
           </IonItem>
-          <IonItem lines="none" href="https://www.facebook.com/jaime.kafati.5" target="_blank" detail={false}>
+          <IonItem lines="none" href="https://www.facebook.com/jaime.kafati.5" target="_blank" rel="noreferrer" detail={false}>
             <IonIcon slot="start" icon={logoFacebook} style={{ color: '#4267B2' }} />
             Facebook
           </IonItem>
-          <IonItem lines="none" href="https://www.youtube.com/channel/UCzz1Z-gsHb9w4bvj3Xh9REg" target="_blank" detail={false}>
+          <IonItem lines="none" href="https://www.youtube.com/channel/UCzz1Z-gsHb9w4bvj3Xh9REg" target="_blank" rel="noreferrer" detail={false}>
             <IonIcon slot="start" icon={logoYoutube} style={{ color: 'red' }} />
             YouTube
           </IonItem>
-          <IonItem lines="none" href="https://www.saatchiart.com/kafati" target="_blank" detail={false}>
+          <IonItem lines="none" href="https://www.saatchiart.com/kafati" target="_blank" rel="noreferrer" detail={false}>
             <div className="custom-icon-container">
               <IonImg src={customIcon} alt="Saatchi Art" />
             </div>

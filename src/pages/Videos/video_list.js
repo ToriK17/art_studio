@@ -2,99 +2,99 @@
 
 export default[
 	// {
-	// 	src: 'https://www.youtube.com/embed/PmjtlK9fWoI',
+	// 	src: 'https://www.youtube-nocookie.com/embed/PmjtlK9fWoI',
 	// 	title: 'youtube home video'
 	// },
 	{
-		src: 'https://www.youtube.com/embed/gCI37evP1uA',
+		src: 'https://www.youtube-nocookie.com/embed/gCI37evP1uA',
 		title: 'Tribunal Mexicano'
 	},
 	{
-		src: 'https://www.youtube.com/embed/LLLU4LfGhy8',
+		src: 'https://www.youtube-nocookie.com/embed/LLLU4LfGhy8',
 		title: 'Simon Looking On'
 	},
 	{
-		src: 'https://www.youtube.com/embed/l6HZgSybDjc',
+		src: 'https://www.youtube-nocookie.com/embed/l6HZgSybDjc',
 		title: 'Ayame'
 	},
 	{
-		src: 'https://www.youtube.com/embed/fWQPg27VR60',
+		src: 'https://www.youtube-nocookie.com/embed/fWQPg27VR60',
 		title: 'Bring US Veterans Home'
 	},
 	{
-		src: 'https://www.youtube.com/embed/ga2YqkoMN1c',
+		src: 'https://www.youtube-nocookie.com/embed/ga2YqkoMN1c',
 		title: 'No Kings in Hell'
 	},
 	{
-		src: 'https://www.youtube.com/embed/DGxKAJ0x438',
+		src: 'https://www.youtube-nocookie.com/embed/DGxKAJ0x438',
 		title: 'Beto'
 	},
 	{
-		src: 'https://www.youtube.com/embed/oKBYiauPRE0',
+		src: 'https://www.youtube-nocookie.com/embed/oKBYiauPRE0',
 		title: 'Eve and the Serpent'
 	},
 	{
-		src: 'https://www.youtube.com/embed/MdGYbmQEFqo',
+		src: 'https://www.youtube-nocookie.com/embed/MdGYbmQEFqo',
 		title: 'Vanitas'
 	},
 	{
-		src: 'https://www.youtube.com/embed/iPfzZ8BEGA0',
+		src: 'https://www.youtube-nocookie.com/embed/iPfzZ8BEGA0',
 		title: 'Outside of Paradise'
 	},
 	{
-		src: 'https://www.youtube.com/embed/9a3uQXRSsPM',
+		src: 'https://www.youtube-nocookie.com/embed/9a3uQXRSsPM',
 		title: 'My Glazing and Texture Building Process (Portrait of the man from Saipan)'
 	},
 	{
-		src: 'https://www.youtube.com/embed/-LWxG-xULlU',
+		src: 'https://www.youtube-nocookie.com/embed/-LWxG-xULlU',
 		title: 'My Palestinian Great Grandmother'
 	},
 	{
-		src: 'https://www.youtube.com/embed/ICWTiR4kpOc',
+		src: 'https://www.youtube-nocookie.com/embed/ICWTiR4kpOc',
 		title: 'Private Wine Label'
 	},
 	{
-		src: 'https://www.youtube.com/embed/MJ5tFe_yVn8',
+		src: 'https://www.youtube-nocookie.com/embed/MJ5tFe_yVn8',
 		title: 'Lookout Mountain'
 	},
 	{
-		src: 'https://www.youtube.com/embed/0lL6eAYtsmM',
+		src: 'https://www.youtube-nocookie.com/embed/0lL6eAYtsmM',
 		title: 'A Tribute to Shireen'
 	},
 	{
-		src: 'https://www.youtube.com/embed/jgDllYsX24o',
+		src: 'https://www.youtube-nocookie.com/embed/jgDllYsX24o',
 		title: 'No stress Alla Prima'
 	},
 	{
-		src: 'https://www.youtube.com/embed/3M0CB6yrPmU',
+		src: 'https://www.youtube-nocookie.com/embed/3M0CB6yrPmU',
 		title: 'Bathsheba'
 	},
 	{
-		src: 'https://www.youtube.com/embed/vwH3zQ6ZzNw',
+		src: 'https://www.youtube-nocookie.com/embed/vwH3zQ6ZzNw',
 		title: 'Thin to Fat Demo'
 	},
 	{
-		src: 'https://www.youtube.com/embed/R7aGQ9XPfqo',
+		src: 'https://www.youtube-nocookie.com/embed/R7aGQ9XPfqo',
 		title: 'Study in Graphics'
 	},
 	{
-		src: 'https://www.youtube.com/embed/FvSPkDrr4W4',
+		src: 'https://www.youtube-nocookie.com/embed/FvSPkDrr4W4',
 		title: 'How I Painted Mother Mary (70+ hours in 6 Minutes)'
 	},
 	{
-		src: 'https://www.youtube.com/embed/yQXfWiuTiqk',
+		src: 'https://www.youtube-nocookie.com/embed/yQXfWiuTiqk',
 		title: 'El Sembrador de los Olivos (The Olive Farmer)'
 	},
 	{
-		src: 'https://www.youtube.com/embed/gbxErXvba-I',
+		src: 'https://www.youtube-nocookie.com/embed/gbxErXvba-I',
 		title: 'Painting a Tropical Scene'
 	},
 	{
-		src: 'https://www.youtube.com/embed/9d3ozuynWEs',
+		src: 'https://www.youtube-nocookie.com/embed/9d3ozuynWEs',
 		title: 'Untitled Short'
 	},
 	{
-		src: 'https://www.youtube.com/embed/kLf0b-lj2p0',
+		src: 'https://www.youtube-nocookie.com/embed/kLf0b-lj2p0',
 		title: 'Exhausted From Bread and Circus'
 	}
 ]

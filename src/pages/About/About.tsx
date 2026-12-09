@@ -179,7 +179,7 @@ const isMobile = useIsMobile();
                 <ul>
                   <li>{links1} <a href="http://tpandgo.com/artes-plasticas/expo-arte-30-latinoamerica-artista-jaime-kafati" target="_blank" rel="noreferrer">{links2}</a>  </li>
                   <li>ES Gallery, Colombia (Instagram: @garcesgallery) <a href="https://garcesgallery.com/" target="_blank" rel="noreferrer">Garces Gallery</a></li>
-                  <li>{links3}<a href="www.econciencia.com" target="_blank" rel="noreferrer">Econciencia</a>  & <a href="https://www.studiovisitmagazine.com/volumes" target="_blank" rel="noreferrer">Studio Visit Magazine</a> </li>
+                  <li>{links3}<a href="https://www.econciencia.com" target="_blank" rel="noreferrer">Econciencia</a>  & <a href="https://www.studiovisitmagazine.com/volumes" target="_blank" rel="noreferrer">Studio Visit Magazine</a> </li>
                   <li>{links4}<a href="https://www.studiovisitmagazine.com/pastvolumes/volume51" target="_blank" rel="noreferrer">Volume 51</a></li>
                 </ul>
               </div>
@@ -244,7 +244,7 @@ const isMobile = useIsMobile();
                 <ul>
                   <li>{links1} <a className='blue-tags' href="http://tpandgo.com/artes-plasticas/expo-arte-30-latinoamerica-artista-jaime-kafati" target="_blank" rel="noreferrer">{links2}</a>  </li>
                   <li>ES Gallery, Colombia (Instagram: @garcesgallery) <a className='blue-tags' href="https://garcesgallery.com/" target="_blank" rel="noreferrer">Garces Gallery</a></li>
-                  <li>{links3}<a className='blue-tags' href="www.econciencia.com" target="_blank" rel="noreferrer"> Econciencia</a>  & <a className='blue-tags' href="https://www.studiovisitmagazine.com/volumes" target="_blank" rel="noreferrer">Studio Visit Magazine</a> </li>
+                  <li>{links3}<a className='blue-tags' href="https://www.econciencia.com" target="_blank" rel="noreferrer"> Econciencia</a>  & <a className='blue-tags' href="https://www.studiovisitmagazine.com/volumes" target="_blank" rel="noreferrer">Studio Visit Magazine</a> </li>
                   <li>{links4}<a className='blue-tags' href="https://www.studiovisitmagazine.com/pastvolumes/volume51" target="_blank" rel="noreferrer">Volume 51</a></li>
                 </ul>
               </div>

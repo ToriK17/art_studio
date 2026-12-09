@@ -69,16 +69,16 @@ const NavBar: React.FC = () => {
             </div>
             <div className="social-links">
               <LanguageToggle />
-              <IonButton fill="clear" href="https://www.instagram.com/kafati_art_studio/?hl=en" target="_blank">
+              <IonButton fill="clear" href="https://www.instagram.com/kafati_art_studio/?hl=en" target="_blank" rel="noreferrer">
                 <IonIcon icon={logoInstagram} style={{ color: 'white' }} />
               </IonButton>
-              <IonButton fill="clear" href="https://www.facebook.com/jaime.kafati.5" target="_blank">
+              <IonButton fill="clear" href="https://www.facebook.com/jaime.kafati.5" target="_blank" rel="noreferrer">
                 <IonIcon icon={logoFacebook} style={{ color: 'royalblue' }} />
               </IonButton>
-              <IonButton fill="clear" href="https://www.youtube.com/channel/UCzz1Z-gsHb9w4bvj3Xh9REg" target="_blank">
+              <IonButton fill="clear" href="https://www.youtube.com/channel/UCzz1Z-gsHb9w4bvj3Xh9REg" target="_blank" rel="noreferrer">
                 <IonIcon icon={logoYoutube} style={{ color: 'red' }} />
               </IonButton>
-              <IonButton fill="clear" href="https://www.saatchiart.com/kafati" target="_blank">
+              <IonButton fill="clear" href="https://www.saatchiart.com/kafati" target="_blank" rel="noreferrer">
                 <img src={customIcon} style={{ width: '24px', height: '24px' }} alt="Saatchi Art" />
               </IonButton>
             </div>
