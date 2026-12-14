@@ -55,6 +55,7 @@ interface Translations {
     li30: string;
     li31: string;
     li32: string;
+    li33: string;
     links: string;
     links1: string;
     links2: string;
@@ -104,6 +105,7 @@ const li29 = (translations as Translations)[language].li29;
 const li30 = (translations as Translations)[language].li30;
 const li31 = (translations as Translations)[language].li31;
 const li32 = (translations as Translations)[language].li32;
+const li33 = (translations as Translations)[language].li33;
 const links = (translations as Translations)[language].links;
 const links1 = (translations as Translations)[language].links1;
 const links2 = (translations as Translations)[language].links2;
@@ -173,6 +175,7 @@ const isMobile = useIsMobile();
                   <li>{li30} – <a href="https://www.gallerium.art/p/signs-and-symbols-2026.html?name=jaime-kafati" target="_blank" rel="noreferrer">Signs and Symbols 2026</a></li>
                   <li>{li31} – <a href="https://www.gallerium.art/p/nudus-2026.html?AW=AW127143916" target="_blank" rel="noreferrer">Nudus 2026</a></li>
                   <li>{li32} – <a href="https://www.artistonish.com/p/april2026.html" target="_blank" rel="noreferrer">Artistonish April 2026</a></li>
+                  <li>{li33} – <a href="https://voyagedenver.com/interview/conversations-with-jaime-kafati" target="_blank" rel="noreferrer">Conversations with Jaime Kafati</a></li>
                   </ul>
 
                 <h3 style={{ color: '#fff' }}>{links}</h3>
@@ -238,6 +241,7 @@ const isMobile = useIsMobile();
                   <li>{li30} – <a className='blue-tags' href="https://www.gallerium.art/p/signs-and-symbols-2026.html?name=jaime-kafati" target="_blank" rel="noreferrer">Signs and Symbols 2026</a></li>
                   <li>{li31} – <a className='blue-tags' href="https://www.gallerium.art/p/nudus-2026.html?AW=AW127143916" target="_blank" rel="noreferrer">Nudus 2026</a></li>
                   <li>{li32} – <a className='blue-tags' href="https://www.artistonish.com/p/april2026.html" target="_blank" rel="noreferrer">Artistonish April 2026</a></li>
+                  <li>{li33} – <a className='blue-tags' href="https://voyagedenver.com/interview/conversations-with-jaime-kafati" target="_blank" rel="noreferrer">Conversations with Jaime Kafati</a></li>
                   </ul>
 
                 <h3 className="blackTextImportant">{links}</h3>
